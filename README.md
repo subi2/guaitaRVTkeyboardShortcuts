@@ -15,9 +15,11 @@ Gestor visual de dreceres de teclat de Revit, pensat per aprendre-les de mica en
 
 ## Ús
 
-Obre `guaitaRVTkeyboardShortcuts.html` (o `index.html`, que és la mateixa còpia per publicar-lo amb GitHub Pages) en qualsevol navegador. No cal instal·lar res ni connexió: és un sol fitxer HTML autònom, sense dependències externes. Les dades (jocs personals i progrés) es desen només al teu navegador.
+Obre `guaitaRVTkeyboardShortcuts.html` en qualsevol navegador. No cal instal·lar res ni connexió: és un sol fitxer HTML autònom, sense dependències externes. Les dades (jocs personals i progrés) es desen només al teu navegador.
 
 Per aplicar un joc a Revit: Fitxer › *Exportar XML del joc actiu*, i a Revit, *Vista › Interfície d'usuari › Dreceres de teclat › Importa…*. Fes abans una còpia del teu joc actual.
+
+El manual és a `HLP_guaitaRVTkeyboardShortcuts-ajuda.html`. `index.html` és la pàgina de presentació.
 
 ## Llicència
 
